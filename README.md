@@ -1,6 +1,6 @@
 # Divinity: Original Sin Enhanced Edition — macOS mouse fix
 
-[Русская инструкция](docs/README.ru.md) · [How it works](docs/technical.md) · [Forum posts](docs/forum-posts.md)
+[How it works](docs/technical.md) · [Forum posts](docs/forum-posts.md)
 
 **Unofficial beta · v0.1.0-beta** for the first game's macOS Steam release.
 
