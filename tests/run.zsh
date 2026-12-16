@@ -15,3 +15,7 @@ echo 'All 69 replacement bytes match the compiled test harness.'
 unzip -p Install.zip Install.command | cmp - Install.command
 [[ $(unzip -Z1 Install.zip) == Install.command ]]
 echo 'Installer ZIP contains exactly the reviewed script.'
+prompt=docs/install-with-ai.txt
+sed -n '/^```text$/,/^```$/p' README.md | sed '1d;$d' | cmp - "$prompt"
+grep -Fxq "$(shasum -a 256 Install.command | cut -d' ' -f1)" "$prompt"
+echo 'The README prompt matches the shareable file and installer checksum.'

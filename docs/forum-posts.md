@@ -10,7 +10,9 @@ I ran into the same problem on a MacBook Air M4. I could see an inventory item u
 
 I put together a small unofficial fix for the macOS Steam version of Divinity: Original Sin Enhanced Edition. In my first tests I could hover over overlapping inventories and drag items with the icon visible again.
 
-Instructions and source — https://github.com/kidJeezah/dosee-mac-mouse-fix
+You can double-click the installer or copy the prompt in the README into Codex or Claude Code on your Mac.
+
+https://github.com/kidJeezah/dosee-mac-mouse-fix
 
 The script checks your game files and makes a separate patched copy of the UI library on your Mac. To undo it, quit Steam, run the installer again and type REMOVE. I’ve only tested build 9676486 so far. If you try it on an M2, I’d love to know whether it also helps with the hotbar and character portraits.
 
