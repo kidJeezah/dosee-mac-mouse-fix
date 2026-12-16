@@ -6,7 +6,7 @@ Forcing every duplicate through the full move handler fixed click-through in an 
 
 ## Current patch
 
-[patch.zsh](../patch.zsh) replaces 69 bytes starting at file offset `0x261cb` in a private copy of the exact supported Intel library. See [branch.s](../branch.s) between Lstart and Lprocess. The surrounding code in that file is a test harness.
+[Install.command](../Install.command) replaces 69 bytes starting at file offset `0x261cb` in a private copy of the exact supported Intel library. See [branch.s](../branch.s) between Lstart and Lprocess. The surrounding code in that file is a test harness.
 
 For identical coordinates, the replacement checks the existing target at player offset `0x2a00` against null and the root at `0x26b0`. It sets bit 0 for a non-root target when the result pointer exists. This follows the target check observed in the motion handler. It works with either button state and avoids dispatching another move. New coordinates continue through normal processing. Other events use the stored pointer coordinates.
 

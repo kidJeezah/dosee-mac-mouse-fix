@@ -12,7 +12,7 @@ I put together a small unofficial fix for the macOS Steam version of Divinity: O
 
 Instructions and source — https://github.com/kidJeezah/dosee-mac-mouse-fix
 
-The script checks your game files and makes a separate patched copy of the UI library on your Mac. To undo it, clear the Steam launch option. I’ve only tested build 9676486 so far. If you try it on an M2, I’d love to know whether it also helps with the hotbar and character portraits.
+The script checks your game files and makes a separate patched copy of the UI library on your Mac. To undo it, quit Steam, run the installer again and type REMOVE. I’ve only tested build 9676486 so far. If you try it on an M2, I’d love to know whether it also helps with the hotbar and character portraits.
 
 ## Larian Studios forum
 
@@ -40,7 +40,7 @@ I made a small patch and tested it on my M4 MacBook Air. Overlapping inventories
 
 https://github.com/kidJeezah/dosee-mac-mouse-fix
 
-It’s for the first game, macOS Steam build 9676486. The repo contains scripts and source. Setup builds a separate library from your installed copy and gives you a Steam launch option. You can revert by removing that option. Please review the scripts first.
+It’s for the first game, macOS Steam build 9676486. Quit Steam, unzip the download and double-click Install.command. It builds a separate library from your installed copy and sets the launch option for you. Run it again with Steam closed to uninstall.
 
 If you try it, which Mac and macOS version are you using? Do tooltips, trading and dragging between inventories work for you?
 
