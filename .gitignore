@@ -1,0 +1,8 @@
+/local/
+/.build.*
+*.dylib
+*.app/
+*.log
+*.zip
+.DS_Store
+/tests/probe
